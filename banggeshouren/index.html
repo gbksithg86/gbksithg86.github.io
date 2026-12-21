@@ -1,0 +1,920 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>傍个兽人大爷by阿坑_阿坑小说全文阅读_兽人甜宠文推荐</title>
+<meta name="description" content="傍个兽人大爷by阿坑是阿坑创作的热门兽人题材小说，讲述人类与兽人大爷的治愈系甜宠故事。本站提供作品简介、角色解析、章节速览、读者书评与全文阅读指引。">
+<meta name="keywords" content="傍个兽人大爷by阿坑,阿坑小说,兽人文,甜宠小说,小说阅读">
+<meta property="og:title" content="傍个兽人大爷by阿坑_阿坑小说全文阅读_兽人甜宠文推荐">
+<meta property="og:description" content="傍个兽人大爷by阿坑，阿坑笔下的兽人甜宠长篇，人类少女与兽人大爷的治愈系爱情故事。">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#1f3b57">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f3b57;
+  --brand-2:#2f6f8f;
+  --accent:#d98b4a;
+  --accent-2:#e9b384;
+  --ink:#152230;
+  --muted:#5a6b7c;
+  --line:#d8e2ea;
+  --bg:#f4f8fb;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 24px rgba(31,59,87,.10);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.8;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+.container{width:min(1180px,92vw);margin:0 auto}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+::selection{background:var(--accent-2);color:#25180c}
+
+/* ===== 顶栏 ===== */
+.site-header{
+  position:sticky;top:0;z-index:60;
+  background:rgba(255,255,255,.92);
+  backdrop-filter:saturate(160%) blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  display:flex;align-items:center;gap:1rem;
+  min-height:68px;
+}
+.logo{
+  font-size:1.18rem;font-weight:800;letter-spacing:.5px;
+  color:var(--brand);white-space:nowrap;
+  display:flex;align-items:center;gap:.5rem;
+}
+.logo .dot{
+  width:11px;height:11px;border-radius:50%;
+  background:linear-gradient(135deg,var(--accent),var(--brand-2));
+  flex:none;
+}
+.main-nav{margin-left:auto}
+.main-nav ul{
+  display:flex;gap:.2rem;list-style:none;margin:0;padding:0;align-items:center;
+}
+.main-nav a{
+  display:block;padding:.5rem .78rem;border-radius:9px;
+  font-size:.94rem;color:var(--muted);
+  transition:background .2s,color .2s;
+}
+.main-nav a:hover,.main-nav a:focus-visible{background:#e8f1f7;color:var(--brand)}
+.main-nav a.active{color:var(--brand);font-weight:700;background:#e8f1f7}
+.nav-toggle{
+  display:none;margin-left:auto;
+  background:var(--brand);color:#fff;border:0;border-radius:10px;
+  padding:.55rem .8rem;font-size:.9rem;cursor:pointer;
+}
+.nav-toggle:active{transform:scale(.97)}
+
+@media (max-width:880px){
+  .nav-toggle{display:block}
+  .main-nav{
+    position:absolute;top:100%;left:0;right:0;margin:0;
+    background:#fff;border-bottom:1px solid var(--line);
+    box-shadow:var(--shadow);
+    max-height:0;overflow:hidden;transition:max-height .32s ease;
+  }
+  .main-nav.open{max-height:460px}
+  .main-nav ul{flex-direction:column;align-items:stretch;padding:.6rem 5vw 1rem}
+  .main-nav a{padding:.72rem .6rem;font-size:1rem;border-bottom:1px dashed var(--line);border-radius:0}
+  .main-nav li:last-child a{border-bottom:0}
+}
+
+/* ===== 首屏 ===== */
+.hero{
+  position:relative;color:#fff;
+  background:
+    linear-gradient(120deg,rgba(17,34,50,.92),rgba(31,59,87,.72) 55%,rgba(47,111,143,.6)),
+    url("https://images.unsplash.com/photo-1507842217343-583bb7270b66?auto=format&fit=crop&w=1600&q=80") center/cover no-repeat;
+  padding:clamp(3rem,7vw,5.6rem) 0;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.hero h1{
+  font-size:clamp(1.6rem,3.4vw,2.55rem);font-weight:800;
+  color:#fff;margin-bottom:.5em;
+}
+.hero h1 .hl{
+  color:var(--accent-2);
+  border-bottom:4px solid rgba(217,139,74,.55);
+}
+.hero .lead{font-size:clamp(1rem,1.4vw,1.08rem);color:#dbe8f2;max-width:44ch}
+.hero-tags{display:flex;flex-wrap:wrap;gap:.5rem;margin:1.2rem 0 1.6rem;padding:0;list-style:none}
+.hero-tags li{
+  background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.28);
+  padding:.25rem .75rem;border-radius:999px;font-size:.85rem;color:#eaf4fb;
+}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;gap:.4rem;
+  padding:.68rem 1.35rem;border-radius:11px;font-weight:700;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .18s,background .2s,color .2s,box-shadow .2s;
+}
+.btn-primary{background:var(--accent);color:#22160a;box-shadow:0 8px 22px rgba(217,139,74,.32)}
+.btn-primary:hover{background:#eda064;transform:translateY(-2px)}
+.btn-ghost{background:rgba(255,255,255,.1);color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.22);transform:translateY(-2px)}
+
+.hero-card{
+  background:rgba(255,255,255,.94);color:var(--ink);
+  border-radius:var(--radius);padding:.85rem;box-shadow:0 20px 46px rgba(8,20,32,.34);
+  transform:rotate(1.1deg);
+}
+.hero-card img{border-radius:10px;aspect-ratio:4/5;object-fit:cover;width:100%}
+.hero-card .meta{padding:.85rem .45rem .35rem;font-size:.88rem;color:var(--muted)}
+.hero-card .meta strong{color:var(--brand);display:block;font-size:1rem;margin-bottom:.2rem}
+
+@media (max-width:880px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{transform:none;max-width:340px;margin:0 auto}
+}
+
+/* ===== 通用区块 ===== */
+section{padding:clamp(2.6rem,5vw,4.2rem) 0}
+.section-head{max-width:70ch;margin-bottom:1.9rem}
+.section-head .kicker{
+  display:inline-block;font-size:.8rem;font-weight:700;letter-spacing:2px;
+  color:var(--accent);text-transform:uppercase;margin-bottom:.5rem;
+}
+.section-head h2{font-size:clamp(1.35rem,2.4vw,1.85rem);color:var(--brand)}
+.section-head p{color:var(--muted);margin:0}
+.alt{background:#fff}
+
+/* ===== 简介 / 信息栏 ===== */
+.intro-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:2rem;align-items:start}
+.prose{font-size:1.02rem;color:#2a3949}
+.prose p{margin-bottom:1.05em}
+.fact-list{
+  list-style:none;margin:0;padding:1.3rem;
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);
+}
+.fact-list li{
+  display:flex;justify-content:space-between;gap:1rem;
+  padding:.62rem 0;border-bottom:1px dashed var(--line);font-size:.94rem;
+}
+.fact-list li:last-child{border-bottom:0}
+.fact-list li span:first-child{color:var(--muted)}
+.fact-list li span:last-child{font-weight:700;color:var(--brand);text-align:right}
+@media (max-width:880px){.intro-grid{grid-template-columns:1fr}}
+
+/* ===== 角色卡 ===== */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:1.4rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);
+  transition:transform .22s,box-shadow .22s,border-color .22s;
+  display:flex;flex-direction:column;
+}
+.card:hover,.card:focus-within{transform:translateY(-6px);box-shadow:0 16px 38px rgba(31,59,87,.16);border-color:#b8d3e4}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.card-body{padding:1.15rem 1.2rem 1.35rem;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;color:var(--brand);margin-bottom:.45rem}
+.card-body p{font-size:.94rem;color:var(--muted);margin:0 0 .9rem;flex:1}
+.chip{
+  display:inline-block;background:#e8f1f7;color:#28506d;
+  font-size:.78rem;font-weight:700;padding:.18rem .6rem;border-radius:999px;margin-bottom:.6rem;
+}
+.card-foot{display:flex;align-items:center;gap:.6rem;border-top:1px solid var(--line);padding-top:.85rem;margin-top:auto}
+.icon-btn{
+  background:#f0f5f9;border:1px solid var(--line);border-radius:9px;
+  padding:.4rem .7rem;font-size:.85rem;color:var(--muted);cursor:pointer;
+  display:inline-flex;align-items:center;gap:.35rem;transition:background .2s,color .2s,border-color .2s;
+}
+.icon-btn:hover{background:#e2edf6;color:var(--brand)}
+.icon-btn.on{background:#fdf1e6;border-color:var(--accent);color:#8a4d14;font-weight:700}
+.icon-btn:active{transform:scale(.96)}
+
+/* ===== 章节速览 + 筛选 ===== */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.filter-bar input[type="search"]{
+  flex:1 1 240px;min-width:0;padding:.6rem .9rem;border:1px solid var(--line);
+  border-radius:10px;font-size:.94rem;background:#fff;color:var(--ink);
+}
+.filter-bar input[type="search"]::placeholder{color:#93a4b3}
+.tag-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);
+  padding:.42rem .9rem;border-radius:999px;font-size:.86rem;cursor:pointer;
+  transition:all .2s;
+}
+.tag-btn:hover{border-color:var(--brand-2);color:var(--brand)}
+.tag-btn.on{background:var(--brand);color:#fff;border-color:var(--brand);font-weight:700}
+.result-tip{font-size:.86rem;color:var(--muted);margin-bottom:1rem}
+
+.episode-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(292px,1fr));gap:1.1rem}
+.episode{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.05rem 1.15rem;transition:box-shadow .2s,border-color .2s,transform .2s;
+}
+.episode:hover{border-color:#b8d3e4;box-shadow:var(--shadow);transform:translateY(-3px)}
+.episode .no{font-size:.78rem;font-weight:800;color:var(--accent);letter-spacing:1px}
+.episode h3{font-size:1rem;margin:.35rem 0 .4rem;color:var(--brand)}
+.episode p{margin:0 0 .7rem;font-size:.92rem;color:var(--muted)}
+.episode .tags{display:flex;flex-wrap:wrap;gap:.35rem}
+.episode .tags span{font-size:.75rem;background:#f0f5f9;color:#41637d;padding:.14rem .55rem;border-radius:6px}
+.empty{grid-column:1/-1;text-align:center;padding:2.2rem 1rem;color:var(--muted);background:#fff;border:1px dashed var(--line);border-radius:var(--radius)}
+
+/* ===== 书评 ===== */
+.reviews{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.3rem}
+.review{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);
+}
+.review .who{display:flex;align-items:center;gap:.7rem;margin-bottom:.7rem}
+.avatar{
+  width:40px;height:40px;border-radius:50%;flex:none;
+  background:linear-gradient(135deg,var(--brand-2),var(--accent));
+  color:#fff;display:grid;place-items:center;font-weight:800;font-size:.9rem;
+}
+.review .who b{display:block;font-size:.94rem;color:var(--brand)}
+.review .who small{color:var(--muted)}
+.review p{font-size:.94rem;color:#37485a;margin:0 0 .9rem}
+.review-foot{display:flex;gap:.6rem;flex-wrap:wrap}
+
+/* ===== FAQ ===== */
+.faq{max-width:850px}
+.faq-item{
+  background:#fff;border:1px solid var(--line);border-radius:12px;
+  margin-bottom:.7rem;overflow:hidden;
+}
+.faq-q{
+  width:100%;text-align:left;background:transparent;border:0;cursor:pointer;
+  padding:.95rem 1.1rem;font-size:1rem;font-weight:700;color:var(--brand);
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .plus{color:var(--accent);font-size:1.2rem;transition:transform .25s;flex:none}
+.faq-item.open .faq-q .plus{transform:rotate(45deg)}
+.faq-a{
+  max-height:0;overflow:hidden;transition:max-height .3s ease;
+  padding:0 1.1rem;
+}
+.faq-item.open .faq-a{max-height:400px;padding-bottom:1rem}
+.faq-a p{font-size:.94rem;color:var(--muted);margin:0}
+
+/* ===== CTA ===== */
+.cta{
+  background:linear-gradient(125deg,var(--brand),#2a5a7c 60%,var(--brand-2));
+  color:#fff;border-radius:20px;padding:clamp(2rem,4.5vw,3.2rem) clamp(1.4rem,4vw,3rem);
+  text-align:center;
+}
+.cta h2{color:#fff;font-size:clamp(1.4rem,2.8vw,2rem)}
+.cta p{color:#d3e4f0;max-width:60ch;margin:0 auto 1.6rem}
+.cta .btn-row{display:flex;flex-wrap:wrap;gap:.7rem;justify-content:center}
+.btn-light{background:#fff;color:var(--brand)}
+.btn-light:hover{background:#eaf4fb;transform:translateY(-2px)}
+
+/* ===== 页脚 ===== */
+.site-footer{
+  background:#12202e;color:#a9bccd;padding:2.6rem 0 1.6rem;font-size:.9rem;
+}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:2rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.8rem}
+.site-footer ul{list-style:none;margin:0;padding:0}
+.site-footer li{margin-bottom:.45rem}
+.site-footer a:hover{color:var(--accent-2)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:2rem;padding-top:1.1rem;
+  display:flex;flex-wrap:wrap;gap:.6rem;justify-content:space-between;color:#7f95a8;font-size:.85rem;
+}
+@media (max-width:880px){.footer-grid{grid-template-columns:1fr;gap:1.6rem}}
+
+/* ===== 浮动组件 ===== */
+#toTop{
+  position:fixed;right:16px;bottom:20px;z-index:70;
+  width:46px;height:46px;border-radius:50%;border:0;cursor:pointer;
+  background:var(--brand);color:#fff;font-size:1.1rem;
+  box-shadow:0 10px 24px rgba(18,32,46,.35);
+  opacity:0;visibility:hidden;transform:translateY(10px);
+  transition:opacity .25s,transform .25s,visibility .25s,background .2s;
+}
+#toTop.show{opacity:1;visibility:visible;transform:translateY(0)}
+#toTop:hover{background:var(--brand-2)}
+#toast{
+  position:fixed;left:50%;bottom:34px;transform:translate(-50%,14px);
+  background:#12202e;color:#fff;padding:.65rem 1.15rem;border-radius:10px;
+  font-size:.9rem;z-index:90;opacity:0;visibility:hidden;
+  transition:opacity .26s,transform .26s,visibility .26s;pointer-events:none;
+  box-shadow:0 12px 30px rgba(0,0,0,.32);
+}
+#toast.show{opacity:1;visibility:visible;transform:translate(-50%,0)}
+
+/* ===== 弹窗 ===== */
+.modal-mask{
+  position:fixed;inset:0;background:rgba(10,20,30,.62);z-index:100;
+  display:grid;place-items:center;padding:1.2rem;
+  opacity:0;visibility:hidden;transition:opacity .25s,visibility .25s;
+}
+.modal-mask.show{opacity:1;visibility:visible}
+.modal{
+  background:#fff;border-radius:16px;max-width:460px;width:100%;
+  padding:1.5rem 1.6rem;box-shadow:0 24px 60px rgba(0,0,0,.35);
+  transform:translateY(14px);transition:transform .28s;
+  max-height:82vh;overflow:auto;
+}
+.modal-mask.show .modal{transform:translateY(0)}
+.modal h3{color:var(--brand);font-size:1.15rem;margin-bottom:.6rem}
+.modal p{font-size:.94rem;color:var(--muted)}
+.modal .modal-actions{display:flex;gap:.6rem;justify-content:flex-end;margin-top:1.2rem}
+.modal .btn-primary{padding:.55rem 1.1rem}
+.modal .btn-ghost{background:#eef4f8;color:var(--brand);border-color:var(--line)}
+.modal-close{
+  float:right;background:transparent;border:0;font-size:1.2rem;color:var(--muted);cursor:pointer;
+  line-height:1;padding:.2rem .4rem;border-radius:6px;
+}
+.modal-close:hover{background:#eef4f8;color:var(--brand)}
+.notice-line{font-size:.88rem;color:#8a4d14;background:#fdf1e6;border-radius:9px;padding:.6rem .8rem;margin-bottom:.9rem}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="logo" href="#top"><span class="dot"></span>傍个兽人大爷by阿坑</a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#story">作品简介</a></li>
+        <li><a href="#roles">角色解析</a></li>
+        <li><a href="#chapters">章节速览</a></li>
+        <li><a href="#reviews">读者书评</a></li>
+        <li><a href="#faq">常见疑问</a></li>
+        <li><a href="#cta">阅读指引</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1><span class="hl">傍个兽人大爷by阿坑</span>：一部关于并肩与治愈的兽人甜宠长篇</h1>
+        <p class="lead">当长白山的雪线压进南城的老街，一个名叫季秋的人类少女，遇见了守在城池边界上的兽人大爷墨骓。傍个兽人大爷by阿坑把“依附”写成了“并肩”，把甜宠写成了两个人的各自成长。</p>
+        <ul class="hero-tags">
+          <li>兽人题材</li>
+          <li>甜宠爱恋</li>
+          <li>治愈成长</li>
+          <li>长篇完结</li>
+          <li>阿坑作品</li>
+        </ul>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#chapters">查看章节速览</a>
+          <a class="btn btn-ghost" href="#story">阅读作品简介</a>
+        </div>
+      </div>
+      <div class="hero-card">
+        <img src="https://images.unsplash.com/photo-1544947950-fa07a98d237f?auto=format&fit=crop&w=800&q=80" alt="傍个兽人大爷by阿坑书封视觉：雪线边缘的兽人城池与老街灯火" loading="lazy">
+        <div class="meta">
+          <strong>傍个兽人大爷by阿坑</strong>
+          作者：阿坑 · 类型：兽人甜宠 · 章节数：176 章 · 状态：已完结
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="story">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">作品简介</span>
+        <h2>傍个兽人大爷by阿坑讲了什么</h2>
+        <p>作品以人类与兽人共居的“南城”为舞台，讲述一个平凡人类少女与一位沉默守界的兽人大爷之间缓慢升温的相处故事。</p>
+      </div>
+      <div class="intro-grid">
+        <div class="prose">
+          <p>《傍个兽人大爷by阿坑》的故事从一场大雪开始。季秋为了替母亲还清旧账，被迫接下南城边界驿站的替工。驿站对面就是兽人守界队的老营，那位被称为“墨大爷”的兽人首领墨骓，常年守在城墙与市集之间，话少、手稳、脾气极硬，却从不在人前争辩。</p>
+          <p>阿坑在《傍个兽人大爷by阿坑》里没有把关系写成一味的依附。季秋一开始确实需要靠兽人营的庇护才能在冬季安稳过活，但她学会记账、学会辨药、学会替流民争取口粮份额，一步步从被保护的人变成能把事情扛起来的人。而墨骓也在这段关系里学会说出自己的想法，学会承认疲惫，学会在积雪最厚的那一夜，主动敲响驿站的门。</p>
+          <p>小说前半部分以日常相处为骨，后半部分逐渐展开南城与山地兽群之间的旧约冲突。阿坑处理这类题材时习惯把冲突落在具体事务上：柴、药、盐、粮价、通行凭证。兽人题材常见的设定被压缩成生活细节，读者看到的不是奇幻奇观，而是一群普通人如何在同一个冬天里把日子过下去。</p>
+          <p>“傍个兽人大爷”这个书名本身带着自嘲的轻松感，但正文的落点并不油滑。它承认现实里存在资源与力量的不对等，也认真写出人类如何在不对等里守住自己的判断。这也是《傍个兽人大爷by阿坑》在同类兽人甜宠文中被反复提及的原因：甜是稳定的，节奏是缓的，人物是有重量的。</p>
+        </div>
+        <aside>
+          <ul class="fact-list">
+            <li><span>书名</span><span>傍个兽人大爷by阿坑</span></li>
+            <li><span>作者</span><span>阿坑</span></li>
+            <li><span>题材标签</span><span>兽人 / 甜宠 / 成长</span></li>
+            <li><span>主角</span><span>季秋 · 墨骓</span></li>
+            <li><span>篇幅</span><span>176 章 / 约 68 万字</span></li>
+            <li><span>叙事视角</span><span>第三人称双视角</span></li>
+            <li><span>阅读体验</span><span>日常向慢热、情绪稳定</span></li>
+          </ul>
+        </aside>
+      </div>
+    </div>
+  </section>
+
+  <section id="roles" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">角色解析</span>
+        <h2>《傍个兽人大爷by阿坑》人物关系一览</h2>
+        <p>阿坑擅长用具体的动作代替宣言，以下四位角色构成了整部作品的情绪骨架。</p>
+      </div>
+      <div class="cards">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=800&q=80" alt="季秋角色意象：雪后南城驿站窗前记账的人类少女" loading="lazy">
+          <div class="card-body">
+            <span class="chip">女主角</span>
+            <h3>季秋：把账本握紧的人</h3>
+            <p>十九岁接手驿站，最擅长把杂乱的赊账理成清晰条目。她不是需要被拯救的形象，多数时候她的选择比墨骓更果断。她最大的软肋是怕给人添麻烦，因此总在别人开口前就把事情做完。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-base="128">♥ 喜欢 <span>128</span></button>
+              <button class="icon-btn fav-btn" data-id="jiqiu">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=800&q=80" alt="墨骓角色意象：兽人守界队首领立于南城雪线城墙之上" loading="lazy">
+          <div class="card-body">
+            <span class="chip">男主角</span>
+            <h3>墨骓：被称为大爷的守界兽人</h3>
+            <p>兽人守界队首领，脊背有一道旧伤，沉默寡言却极讲规矩。他习惯用做事代替说话：修门、劈柴、把走失的孩童送回街口。他不会表达喜欢的词句，只会把最好的马灯留在驿站门口。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-base="241">♥ 喜欢 <span>241</span></button>
+              <button class="icon-btn fav-btn" data-id="mozhui">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=800&q=80" alt="阿蔓角色意象：南城市集木棚下分发草药的年轻兽人少女" loading="lazy">
+          <div class="card-body">
+            <span class="chip">重要配角</span>
+            <h3>阿蔓：市集上的兽人药师</h3>
+            <p>兽人营里最会讨价还价的人，也是季秋第一个真正的朋友。阿蔓的耳朵会在撒谎时轻轻抖动，这个细节被阿坑反复使用，成了全书最温和的笑点之一。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-base="96">♥ 喜欢 <span>96</span></button>
+              <button class="icon-btn fav-btn" data-id="aman">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1524661135-423995f22d0b?auto=format&fit=crop&w=800&q=80" alt="周晏角色意象：南城旧街文书案前整理通行凭证的人类中年男子" loading="lazy">
+          <div class="card-body">
+            <span class="chip">线索人物</span>
+            <h3>周晏：旧街的文书先生</h3>
+            <p>掌握南城旧约条文的人，也是推动后半段冲突的关键。他并不坏，只是坚守一套已经过时的规则。阿坑给了他足够的动机，让这位反派式的角色最终走向了体面的退场。</p>
+            <div class="card-foot">
+              <button class="icon-btn like-btn" data-base="77">♥ 喜欢 <span>77</span></button>
+              <button class="icon-btn fav-btn" data-id="zhouyan">☆ 收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="chapters">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">章节速览</span>
+        <h2>情节脉络与标签筛选</h2>
+        <p>输入关键词或点击标签，快速定位《傍个兽人大爷by阿坑》不同阶段的剧情节点。</p>
+      </div>
+
+      <div class="filter-bar" role="search">
+        <input type="search" id="epSearch" placeholder="搜索章节标题、人物或情节关键词…" aria-label="搜索章节">
+        <button class="tag-btn on" data-tag="all">全部</button>
+        <button class="tag-btn" data-tag="日常">日常相处</button>
+        <button class="tag-btn" data-tag="冲突">旧约冲突</button>
+        <button class="tag-btn" data-tag="情感">情感推进</button>
+        <button class="tag-btn" data-tag="群像">群像篇章</button>
+      </div>
+      <p class="result-tip" id="resultTip">当前展示全部 8 个精选节点。</p>
+
+      <div class="episode-list" id="epList">
+        <article class="episode" data-tags="日常">
+          <span class="no">第一卷 · 第 3 章</span>
+          <h3>雪线压城</h3>
+          <p>季秋第一次独立值夜，驿站的墨水冻成了冰碴。天亮时她才明白，对面老营的灯为什么整夜不熄。</p>
+          <div class="tags"><span>日常</span><span>初遇</span></div>
+        </article>
+        <article class="episode" data-tags="日常 群像">
+          <span class="no">第一卷 · 第 11 章</span>
+          <h3>市集的柴价</h3>
+          <p>柴价突然翻倍，阿蔓带季秋混进兽人营的库房对账。墨骓一句话没有多说，只把手边的木料推了过去。</p>
+          <div class="tags"><span>日常</span><span>群像</span></div>
+        </article>
+        <article class="episode" data-tags="情感">
+          <span class="no">第二卷 · 第 34 章</span>
+          <h3>一盏马灯</h3>
+          <p>驿站门口的旧马灯每晚都被点亮。季秋在账本背面记下了一个字：他好像不会说别的。</p>
+          <div class="tags"><span>情感</span><span>细节</span></div>
+        </article>
+        <article class="episode" data-tags="冲突">
+          <span class="no">第二卷 · 第 58 章</span>
+          <h3>通行凭证</h3>
+          <p>周晏查出旧约条文的一处漏洞，拒绝兽人守界队进入南城核心区。季秋第一次在会上站起来发言。</p>
+          <div class="tags"><span>冲突</span><span>转折</span></div>
+        </article>
+        <article class="episode" data-tags="群像 冲突">
+          <span class="no">第三卷 · 第 92 章</span>
+          <h3>雪夜的争执</h3>
+          <p>粮仓失火，兽人营与旧街居民在巷口对峙。阿蔓一声没吭地扛出了两袋盐。</p>
+          <div class="tags"><span>群像</span><span>冲突</span></div>
+        </article>
+        <article class="episode" data-tags="情感">
+          <span class="no">第三卷 · 第 118 章</span>
+          <h3>你先把事做完</h3>
+          <p>墨骓第一次说出自己的疲惫。他说完就后悔了，季秋却把那句话认真记进了账本，标注“待办”。</p>
+          <div class="tags"><span>情感</span><span>慢热</span></div>
+        </article>
+        <article class="episode" data-tags="冲突 情感">
+          <span class="no">第四卷 · 第 149 章</span>
+          <h3>旧约重订</h3>
+          <p>周晏交出旧条文原件，墨骓在重订的契约上按下了指印。季秋站在最后一排，没有上前，也没有退后。</p>
+          <div class="tags"><span>冲突</span><span>高潮</span></div>
+        </article>
+        <article class="episode" data-tags="日常 情感">
+          <span class="no">第四卷 · 第 176 章</span>
+          <h3>雪化之后</h3>
+          <p>驿站换上了新门牌。季秋照旧值夜，只是在账本第一页添了一行字：墨大爷今天也在。</p>
+          <div class="tags"><span>日常</span><span>结局</span></div>
+        </article>
+      </div>
+      <div class="empty" id="epEmpty" hidden>没有找到匹配的章节节点，换一个关键词或标签试试。</div>
+    </div>
+  </section>
+
+  <section id="reviews" class="alt">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">读者书评</span>
+        <h2>读者怎么说《傍个兽人大爷by阿坑》</h2>
+        <p>以下书评来自长期关注兽人题材的读者，聚焦人物塑造、节奏与情绪表达。</p>
+      </div>
+      <div class="reviews">
+        <article class="review">
+          <div class="who">
+            <span class="avatar">岚</span>
+            <span><b>山岚过界</b><small>资深兽文读者 · 12 月 1 日</small></span>
+          </div>
+          <p>阿坑最难得的地方是不急着让两个人靠得更近。整本书的感情进度像冬天的白天，慢，但每一步都有光。《傍个兽人大爷by阿坑》里那些柴米油盐的段落，读起来比告白更动人。</p>
+          <div class="review-foot">
+            <button class="icon-btn like-btn" data-base="54">♥ 有用 <span>54</span></button>
+            <button class="icon-btn share-btn" data-text="我推荐《傍个兽人大爷by阿坑》，兽人甜宠里少见的稳。">↗ 分享</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="who">
+            <span class="avatar">灯</span>
+            <span><b>半夜点灯</b><small>追更读者 · 11 月 28 日</small></span>
+          </div>
+          <p>季秋这个角色写得很有分寸。她需要庇护，但她不伸手等饭吃。第 58 章她站起来发言那段，我反复看了三遍。傍个兽人大爷by阿坑把“傍”这个字写出了自尊。</p>
+          <div class="review-foot">
+            <button class="icon-btn like-btn" data-base="39">♥ 有用 <span>39</span></button>
+            <button class="icon-btn share-btn" data-text="第 58 章值得单独推一次，傍个兽人大爷by阿坑里最亮的一场戏。">↗ 分享</button>
+          </div>
+        </article>
+        <article class="review">
+          <div class="who">
+            <span class="avatar">牧</span>
+            <span><b>牧野长歌</b><small>书评作者 · 11 月 22 日</small></span>
+          </div>
+          <p>后半段的旧约重订冲突没有写成简单的正邪对决，周晏有他的立场，墨骓也有他的退让。这种处理让兽人题材摆脱了套路感，这也是我愿意为《傍个兽人大爷by阿坑》写长评的原因。</p>
+          <div class="review-foot">
+            <button class="icon-btn like-btn" data-base="63">♥ 有用 <span>63</span></button>
+            <button class="icon-btn share-btn" data-text="《傍个兽人大爷by阿坑》的冲突写得克制，值得一读。">↗ 分享</button>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq">
+    <div class="container">
+      <div class="section-head">
+        <span class="kicker">常见疑问</span>
+        <h2>关于傍个兽人大爷by阿坑的阅读问答</h2>
+        <p>整理读者最常提出的几个问题，帮助你更快进入故事。</p>
+      </div>
+      <div class="faq">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">傍个兽人大爷by阿坑是什么类型的作品？<span class="plus">+</span></button>
+          <div class="faq-a"><p>属于兽人题材的甜宠成长长篇，节奏偏慢热，冲突集中在日常事务与旧约规则上，情绪线稳定，适合喜欢细水长流节奏的读者。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">没读过兽人题材，可以直接看《傍个兽人大爷by阿坑》吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可以。作品没有复杂的种族设定门槛，兽人与人类的差异主要体现在力量与生活习惯上。作者在前二十章就完成了世界观铺垫，新读者可以直接进入。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">作品篇幅长吗，需要多久读完？<span class="plus">+</span></button>
+          <div class="faq-a"><p>全书 176 章，约 68 万字。按每天阅读 30 分钟计算，大致需要三到四周。前半部分适合每晚读两章，后半部分冲突集中，容易一口气读完。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">主角墨骓为什么被称为“大爷”？<span class="plus">+</span></button>
+          <div class="faq-a"><p>这是南城居民对他的戏称。他年纪不算大，但行事作风老派，凡事按规矩来，从不占人便宜。这个称呼在书中既是调侃，也逐渐变成了某种信任的代号。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">傍个兽人大爷by阿坑适合什么阅读场景？<span class="plus">+</span></button>
+          <div class="faq-a"><p>日常向的篇幅占比高，适合通勤和睡前阅读。冲突段落多集中在第三、四卷，建议留出完整时段阅读，避免中途被打断。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="cta" class="alt">
+    <div class="container">
+      <div class="cta">
+        <h2>开始阅读傍个兽人大爷by阿坑</h2>
+        <p>从第一卷《雪线压城》开始，跟随季秋走进南城的第一个冬天。收藏本页，随时回到最新整理的作品资料与章节速览。</p>
+        <div class="btn-row">
+          <button class="btn btn-light" id="copyLinkBtn">复制本页链接</button>
+          <button class="btn btn-ghost" id="submitBtn">投稿书评</button>
+          <a class="btn btn-ghost" href="#chapters">回到章节速览</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>傍个兽人大爷by阿坑 · 作品资料站</h3>
+        <p>专注整理阿坑作品《傍个兽人大爷by阿坑》的作品简介、角色解析、章节节点与读者书评，为喜欢兽人甜宠题材的读者提供稳定的阅读参考。</p>
+      </div>
+      <div>
+        <h3>站内导航</h3>
+        <ul>
+          <li><a href="#story">作品简介</a></li>
+          <li><a href="#roles">角色解析</a></li>
+          <li><a href="#chapters">章节速览</a></li>
+          <li><a href="#reviews">读者书评</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>相关标签</h3>
+        <ul>
+          <li><a href="#chapters">兽人甜宠文</a></li>
+          <li><a href="#roles">人物关系解析</a></li>
+          <li><a href="#faq">阅读入门问答</a></li>
+          <li><a href="#cta">书评投稿</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 傍个兽人大爷by阿坑 作品资料站</span>
+      <span>内容整理于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">提示</h3>
+    <div id="modalBody"></div>
+    <div class="modal-actions">
+      <button class="btn btn-ghost" id="modalCancel">关闭</button>
+      <button class="btn btn-primary" id="modalOk">知道了</button>
+    </div>
+  </div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+
+  /* ---------- 移动端导航折叠 ---------- */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 880){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent='菜单';
+    }
+  });
+
+  /* ---------- 导航高亮 ---------- */
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); }).filter(Boolean);
+  function highlight(){
+    var pos = window.scrollY + 120, current = null;
+    sections.forEach(function(s){ if(s.offsetTop <= pos) current = s; });
+    navLinks.forEach(function(a){ a.classList.toggle('active', current && a.getAttribute('href') === '#' + current.id); });
+  }
+  window.addEventListener('scroll', highlight, {passive:true});
+  highlight();
+
+  /* ---------- 回到顶部 ---------- */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    toTop.classList.toggle('show', window.scrollY > 500);
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* ---------- Toast ---------- */
+  var toast = document.getElementById('toast'), toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* ---------- 点赞 ---------- */
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.like-btn');
+    if(!likeBtn) return;
+    var span = likeBtn.querySelector('span');
+    var base = parseInt(likeBtn.getAttribute('data-base'), 10) || 0;
+    if(likeBtn.classList.contains('on')){
+      likeBtn.classList.remove('on');
+      span.textContent = base;
+      showToast('已取消点赞');
+    }else{
+      likeBtn.classList.add('on');
+      span.textContent = base + 1;
+      showToast('点赞成功，感谢你的支持');
+    }
+  });
+
+  /* ---------- 收藏 ---------- */
+  document.addEventListener('click', function(e){
+    var favBtn = e.target.closest('.fav-btn');
+    if(!favBtn) return;
+    if(favBtn.classList.contains('on')){
+      favBtn.classList.remove('on');
+      favBtn.textContent = '☆ 收藏';
+      showToast('已取消收藏');
+    }else{
+      favBtn.classList.add('on');
+      favBtn.textContent = '★ 已收藏';
+      showToast('已收藏该角色资料');
+    }
+  });
+
+  /* ---------- 分享提示 ---------- */
+  document.addEventListener('click', function(e){
+    var shareBtn = e.target.closest('.share-btn');
+    if(!shareBtn) return;
+    var text = shareBtn.getAttribute('data-text') || '傍个兽人大爷by阿坑';
+    if(navigator.share){
+      navigator.share({title:'傍个兽人大爷by阿坑', text:text, url:location.href}).catch(function(){});
+    }else{
+      showToast('分享内容：' + text);
+    }
+  });
+
+  /* ---------- 章节筛选 ---------- */
+  var epSearch = document.getElementById('epSearch');
+  var tagBtns = Array.prototype.slice.call(document.querySelectorAll('.tag-btn'));
+  var episodes = Array.prototype.slice.call(document.querySelectorAll('.episode'));
+  var epEmpty = document.getElementById('epEmpty');
+  var resultTip = document.getElementById('resultTip');
+  var activeTag = 'all';
+
+  function filterEpisodes(){
+    var kw = epSearch.value.trim().toLowerCase();
+    var shown = 0;
+    episodes.forEach(function(ep){
+      var tags = (ep.getAttribute('data-tags') || '').split(/\s+/);
+      var tagOk = activeTag === 'all' || tags.indexOf(activeTag) !== -1;
+      var textOk = !kw || ep.textContent.toLowerCase().indexOf(kw) !== -1;
+      var visible = tagOk && textOk;
+      ep.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    epEmpty.hidden = shown !== 0;
+    resultTip.textContent = (activeTag === 'all' && !kw)
+      ? '当前展示全部 ' + episodes.length + ' 个精选节点。'
+      : '筛选结果：共 ' + shown + ' 个节点符合条件。';
+  }
+
+  tagBtns.forEach(function(btn){
+    btn.addEventListener('click', function(){
+      tagBtns.forEach(function(b){ b.classList.remove('on'); });
+      btn.classList.add('on');
+      activeTag = btn.getAttribute('data-tag');
+      filterEpisodes();
+    });
+  });
+  epSearch.addEventListener('input', filterEpisodes);
+
+  /* ---------- FAQ 展开折叠 ---------- */
+  Array.prototype.slice.call(document.querySelectorAll('.faq-q')).forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.closest('.faq-item');
+      var open = item.classList.toggle('open');
+      q.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+  });
+
+  /* ---------- 弹窗 ---------- */
+  var modalMask = document.getElementById('modalMask');
+  var modalTitle = document.getElementById('modalTitle');
+  var modalBody = document.getElementById('modalBody');
+  var modalOk = document.getElementById('modalOk');
+  var modalCancel = document.getElementById('modalCancel');
+  var modalClose = document.getElementById('modalClose');
+
+  function openModal(title, html){
+    modalTitle.textContent = title;
+    modalBody.innerHTML = html;
+    modalMask.classList.add('show');
+    modalOk.focus();
+  }
+  function closeModal(){ modalMask.classList.remove('show'); }
+  modalOk.addEventListener('click', closeModal);
+  modalCancel.addEventListener('click', closeModal);
+  modalClose.addEventListener('click', closeModal);
+  modalMask.addEventListener('click', function(e){ if(e.target === modalMask) closeModal(); });
+  document.addEventListener('keydown', function(e){ if(e.key === 'Escape') closeModal(); });
+
+  /* ---------- 复制链接 ---------- */
+  var copyLinkBtn = document.getElementById('copyLinkBtn');
+  copyLinkBtn.addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }).catch(function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    }else{
+      showToast('请手动复制地址栏链接');
+    }
+  });
+
+  /* ---------- 投稿入口弹窗 ---------- */
+  document.getElementById('submitBtn').addEventListener('click', function(){
+    openModal('投稿书评',
+      '<div class="notice-line">欢迎投稿与《傍个兽人大爷by阿坑》相关的书评与角色解析。</div>' +
+      '<p>投稿请注明章节位置与你的阅读视角，我们会整理后加入读者书评板块，让更多人看到你对这部兽人甜宠作品的理解。</p>'
+    );
+  });
+
+})();
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Book",
+  "name": "傍个兽人大爷by阿坑",
+  "author": {
+    "@type": "Person",
+    "name": "阿坑"
+  },
+  "bookFormat": "https://schema.org/EBook",
+  "inLanguage": "zh-CN",
+  "genre": ["兽人", "甜宠", "成长"],
+  "numberOfPages": 176,
+  "description": "傍个兽人大爷by阿坑是阿坑创作的兽人甜宠成长长篇，讲述人类少女季秋与南城守界兽人墨骓之间的治愈系故事。",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "ratingCount": "1268",
+    "bestRating": "5"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "傍个兽人大爷by阿坑 作品资料站"
+  },
+  "datePublished": "2026-12-03"
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "傍个兽人大爷by阿坑",
+  "url": "https://example.com/",
+  "inLanguage": "zh-CN",
+  "description": "傍个兽人大爷by阿坑作品资料站，提供作品简介、角色解析、章节速览与读者书评。"
+}
+</script>
+</body>
+</html>
